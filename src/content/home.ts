@@ -128,10 +128,10 @@ function machineCardsDe(): HomeMachineCard[] {
     {
       title: "UNION BFP 130/6",
       description: "Horizontal-Tischbohrwerk mit 130 mm Spindel, Heidenhain/Sony-Digitalanzeige und Planzugkopf.",
-      imageSrc: "/machines/union-bfp-130-6/main-pic.jpg",
+      imageSrc: "/machines/union-bfp-130-6/main-pic.png",
       imageAlt: "UNION BFP 130/6 Horizontal-Tischbohrwerk",
       href: "/de/machines/union-bfp-130-6/",
-      status: "available"
+      status: "sold"
     },
     {
       title: "1969 Leopoldo Pontiggia H 600 x 5000",
@@ -168,10 +168,10 @@ function machineCardsDe(): HomeMachineCard[] {
     {
       title: "VEB Mikromat SFW 200x600",
       description: "Flachschleifmaschine mit 600 mm Schleiflänge, 200 mm Schleifbreite und 3,0 kW Anschlussleistung.",
-      imageSrc: "/machines/mikromat-sfw-200x600/main-pic.jpg",
+      imageSrc: "/machines/mikromat-sfw-200x600/main-pic.png",
       imageAlt: "VEB Mikromat SFW 200x600 Flachschleifmaschine",
       href: "/de/machines/mikromat-sfw-200x600/",
-      status: "available"
+      status: "sold"
     },
     {
       title: "1958 Heidenreich & Harbeck VDF 21 RO",
@@ -237,10 +237,10 @@ function machineCardsEn(): HomeMachineCard[] {
     {
       title: "UNION BFP 130/6",
       description: "Horizontal table-type boring mill with 130 mm spindle, Heidenhain/Sony DRO, and facing head.",
-      imageSrc: "/machines/union-bfp-130-6/main-pic.jpg",
+      imageSrc: "/machines/union-bfp-130-6/main-pic.png",
       imageAlt: "UNION BFP 130/6 horizontal table-type boring mill",
       href: "/en/machines/union-bfp-130-6/",
-      status: "available"
+      status: "sold"
     },
     {
       title: "1969 Leopoldo Pontiggia H 600 x 5000",
@@ -277,10 +277,10 @@ function machineCardsEn(): HomeMachineCard[] {
     {
       title: "VEB Mikromat SFW 200x600",
       description: "Surface grinding machine with 600 mm grinding length, 200 mm grinding width and 3.0 kW connected load.",
-      imageSrc: "/machines/mikromat-sfw-200x600/main-pic.jpg",
+      imageSrc: "/machines/mikromat-sfw-200x600/main-pic.png",
       imageAlt: "VEB Mikromat SFW 200x600 surface grinding machine",
       href: "/en/machines/mikromat-sfw-200x600/",
-      status: "available"
+      status: "sold"
     },
     {
       title: "1958 Heidenreich & Harbeck VDF 21 RO",
