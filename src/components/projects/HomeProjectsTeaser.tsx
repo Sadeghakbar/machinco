@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import { getPathForRouteKey } from "@/i18n/routes";
 import { getHomepagePortfolioPhotos, hasVisibleProjects, projectImageSrcSet } from "@/content/projects";
-import { getProjectsPageCopy } from "@/content/projectsPage";
+import { getProjectsPageCopy, REFERENCE_VIDEO } from "@/content/projectsPage";
+import { ReferenceVideo } from "@/components/projects/ReferenceVideo";
 
 type HomeProjectsTeaserProps = {
   locale: Locale;
@@ -14,7 +15,9 @@ export function HomeProjectsTeaser({ locale }: HomeProjectsTeaserProps) {
     return null;
   }
 
-  const copy = getProjectsPageCopy(locale).home;
+  const pageCopy = getProjectsPageCopy(locale);
+  const copy = pageCopy.home;
+  const featured = pageCopy.featured;
   const photos = getHomepagePortfolioPhotos();
   const projectsHref = getPathForRouteKey(locale, "projects.index");
 
@@ -27,6 +30,21 @@ export function HomeProjectsTeaser({ locale }: HomeProjectsTeaserProps) {
             <h2 id="home-projects-title">{copy.title}</h2>
           </div>
           <p>{copy.description}</p>
+        </div>
+        <div className="home-projects-feature">
+          <ReferenceVideo
+            src={REFERENCE_VIDEO.src}
+            poster={REFERENCE_VIDEO.poster}
+            label={featured.videoLabel}
+            playLabel={featured.play}
+            pauseLabel={featured.pause}
+            className="home-projects-video"
+          />
+          <div className="home-projects-feature-text">
+            <span className="projects-eyebrow">{featured.eyebrow}</span>
+            <h3>{featured.title}</h3>
+            <p>{featured.description}</p>
+          </div>
         </div>
         {photos.length > 0 ? (
           <div className="home-projects-mosaic">

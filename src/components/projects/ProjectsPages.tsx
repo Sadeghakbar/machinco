@@ -10,10 +10,11 @@ import {
   type ProjectDetailData,
   type ProjectImage
 } from "@/content/projects";
-import type { ProjectsPageCopy } from "@/content/projectsPage";
+import { REFERENCE_VIDEO, type ProjectsPageCopy } from "@/content/projectsPage";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ProjectCta } from "@/components/projects/ProjectCta";
 import { ProjectGallery } from "@/components/projects/ProjectGallery";
+import { ReferenceVideo } from "@/components/projects/ReferenceVideo";
 
 // ---------------------------------------------------------------- Index
 
@@ -33,6 +34,35 @@ export function ProjectsIndexPage({ locale, copy, portfolio, portfolioIsDraft, c
           <span className="projects-eyebrow">{copy.hero.eyebrow}</span>
           <h1>{copy.hero.title}</h1>
           <p>{copy.hero.description}</p>
+        </div>
+      </section>
+
+      <section className="page-section projects-featured" aria-labelledby="projects-featured-title">
+        <div className="container">
+          <div className="projects-featured-grid">
+            <div className="projects-featured-text">
+              <span className="projects-eyebrow">{copy.featured.eyebrow}</span>
+              <h2 id="projects-featured-title" className="projects-section-title">
+                {copy.featured.title}
+              </h2>
+              <p>{copy.featured.description}</p>
+              <ul className="projects-featured-chips">
+                {copy.featured.chips.map((chip) => (
+                  <li key={chip}>
+                    <i className="fa fa-check" aria-hidden="true"></i> {chip}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <ReferenceVideo
+              src={REFERENCE_VIDEO.src}
+              poster={REFERENCE_VIDEO.poster}
+              label={copy.featured.videoLabel}
+              playLabel={copy.featured.play}
+              pauseLabel={copy.featured.pause}
+              className="projects-featured-video"
+            />
+          </div>
         </div>
       </section>
 

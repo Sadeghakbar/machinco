@@ -28,7 +28,22 @@ export type ProjectsPageCopy = {
   lightbox: { open: string; close: string; previous: string; next: string };
   cta: { title: string; description: string; primary: string };
   home: { eyebrow: string; title: string; description: string; cta: string };
+  featured: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    chips: string[];
+    videoLabel: string;
+    play: string;
+    pause: string;
+  };
 };
+
+/** Featured reference video (shared by the projects page and the homepage teaser). */
+export const REFERENCE_VIDEO = {
+  src: "/vids/bohrwerk-referenz.mp4",
+  poster: "/vids/bohrwerk-referenz-poster.jpg"
+} as const;
 
 const serviceOrder: ProjectServiceId[] = [
   "sourcing",
@@ -118,6 +133,17 @@ const copyByLocale: Record<Locale, ProjectsPageCopy> = {
       description:
         "Von der Maschinenbeschaffung und Besichtigung über Demontage und professionelle Verladung bis zu Transport und Exportdokumenten – Machinco begleitet Sie durch den gesamten Maschinenprozess.",
       cta: "Alle Projekte ansehen"
+    },
+    featured: {
+      eyebrow: "Referenzprojekt",
+      title: "Bohrwerk – Demontage, Bergung & Verladung",
+      description:
+        "Vom Unterbauen mit Hydraulikhebern über die Bergung mit Stapler und Mobilkran bis zur transportfertigen Verladung auf den Lkw – komplett durch unser Team.",
+      chips: ["Hydraulisches Unterbauen", "Kran- & Staplerarbeiten", "Lkw-Verladung"],
+      videoLabel:
+        "Referenzvideo: Demontage, Bergung mit Stapler und Mobilkran sowie Lkw-Verladung eines Horizontal-Bohrwerks durch das Machinco-Team",
+      play: "Video abspielen",
+      pause: "Video pausieren"
     }
   },
   en: {
@@ -192,6 +218,17 @@ const copyByLocale: Record<Locale, ProjectsPageCopy> = {
       description:
         "From machine sourcing and inspection to dismantling, professional loading, transport and export documentation, Machinco supports customers throughout the entire machinery process.",
       cta: "View all projects"
+    },
+    featured: {
+      eyebrow: "Featured project",
+      title: "Boring mill – dismantling, recovery & loading",
+      description:
+        "From raising the machine with hydraulic jacks and recovering it with forklift and mobile crane to loading it onto the truck ready for transport – all handled by our team.",
+      chips: ["Hydraulic jacking", "Crane & forklift work", "Truck loading"],
+      videoLabel:
+        "Reference video: dismantling, forklift and mobile crane recovery and truck loading of a horizontal boring mill by the Machinco team",
+      play: "Play video",
+      pause: "Pause video"
     }
   }
 };
